@@ -1,69 +1,69 @@
 [
   {
-    "version": "1.4.18",
-    "title": "Nowe wersje Minecrafta i zmiana konta w grze",
-    "date": "2026-10-24",
-    "content": "Vertex obsługuje teraz Minecrafta od 1.20.1 do 1.21.11, z takim samym wyglądem na każdej wersji. Nowości: zmiana konta bezpośrednio w grze (lista kont zapisanych w launcherze, a launcher podąża za Twoim wyborem), natywna lista języków Minecrafta z logo Vertexa przy obsługiwanych językach, rozmyte tło za każdym ekranem, przebudowany edytor HUD oraz wiele poprawek peleryn i modułów.",
+    "version": "1.4.19",
+    "title": "Nowe menu Vertexa, ostrzejszy HUD i tryb wydajności",
+    "date": "2026-12-03",
+    "content": "Nowe okno Vertexa w grze (Prawy Shift): moduły, kosmetyki, muzyka, zrzuty ekranu i konta wyglądają tak samo na każdej wersji Minecrafta. HUD używa czcionki Minecrafta na ostrych, ciemnych pikselowych panelach, a edytor HUD pokazuje paski zdrowia, głodu i doświadczenia tam, gdzie są w grze. Peleryny ruszają się płynnie i są ostre, a okładki albumów wyraźne. Szybsze działanie: Java 25 dla Minecrafta 1.20.5–1.21.11, nowe profile bez limitu FPS i tryb wydajności w zakładce Vertex Boost dla słabszych komputerów. Zakładka Graj pokazuje pamięć, mody i tryb wydajności, a Dodatki to, co już masz zainstalowane.",
     "translations": {
       "en": {
-        "title": "New Minecraft versions and switching accounts in game",
-        "content": "Vertex now supports Minecraft 1.20.1 through 1.21.11 with the same look on every version. New: switch accounts from inside the game (it lists the accounts saved in the launcher, and the launcher follows your choice), Minecraft's own language list marks the languages Vertex speaks with the Vertex logo, every screen blurs the world behind it, a rebuilt HUD editor, and many cape and module fixes."
+        "title": "New Vertex menu, a sharper HUD and performance mode",
+        "content": "A new Vertex window in game (Right Shift): modules, cosmetics, music, screenshots and accounts look the same on every Minecraft version. The HUD uses Minecraft's font on sharp, dark pixel panels, and the HUD editor shows the health, hunger and experience bars exactly where they are in game. Capes move smoothly and stay sharp, and album covers are crisp. Faster play: Java 25 for Minecraft 1.20.5–1.21.11, no FPS limit for new profiles, and a performance mode in the Vertex Boost tab for weaker PCs. The Play tab shows memory, mods and performance mode, and Add-ons shows what you already have installed."
       },
       "pl": {
-        "title": "Nowe wersje Minecrafta i zmiana konta w grze",
-        "content": "Vertex obsługuje teraz Minecrafta od 1.20.1 do 1.21.11, z takim samym wyglądem na każdej wersji. Nowości: zmiana konta bezpośrednio w grze (lista kont zapisanych w launcherze, a launcher podąża za Twoim wyborem), natywna lista języków Minecrafta z logo Vertexa przy obsługiwanych językach, rozmyte tło za każdym ekranem, przebudowany edytor HUD oraz wiele poprawek peleryn i modułów."
+        "title": "Nowe menu Vertexa, ostrzejszy HUD i tryb wydajności",
+        "content": "Nowe okno Vertexa w grze (Prawy Shift): moduły, kosmetyki, muzyka, zrzuty ekranu i konta wyglądają tak samo na każdej wersji Minecrafta. HUD używa czcionki Minecrafta na ostrych, ciemnych pikselowych panelach, a edytor HUD pokazuje paski zdrowia, głodu i doświadczenia tam, gdzie są w grze. Peleryny ruszają się płynnie i są ostre, a okładki albumów wyraźne. Szybsze działanie: Java 25 dla Minecrafta 1.20.5–1.21.11, nowe profile bez limitu FPS i tryb wydajności w zakładce Vertex Boost dla słabszych komputerów. Zakładka Graj pokazuje pamięć, mody i tryb wydajności, a Dodatki to, co już masz zainstalowane."
       },
       "es": {
-        "title": "Nuevas versiones de Minecraft y cambio de cuenta en el juego",
-        "content": "Vertex ahora es compatible con Minecraft de la 1.20.1 a la 1.21.11, con el mismo aspecto en cada versión. Novedades: cambia de cuenta dentro del juego (muestra las cuentas guardadas en el launcher y el launcher sigue tu elección), la lista de idiomas de Minecraft marca con el logo de Vertex los idiomas que Vertex habla, cada pantalla desenfoca el mundo de fondo, un editor de HUD renovado y muchas correcciones de capas y módulos."
+        "title": "Nuevo menú de Vertex, HUD más nítido y modo rendimiento",
+        "content": "Una nueva ventana de Vertex en el juego (Mayús derecho): módulos, cosméticos, música, capturas de pantalla y cuentas se ven igual en cada versión de Minecraft. El HUD usa la fuente de Minecraft sobre paneles de píxeles oscuros y nítidos, y el editor del HUD muestra las barras de vida, hambre y experiencia justo donde están en el juego. Las capas se mueven con fluidez y se ven nítidas, y las portadas de los álbumes son claras. Más rendimiento: Java 25 para Minecraft 1.20.5–1.21.11, sin límite de FPS en los perfiles nuevos y un modo rendimiento en la pestaña Vertex Boost para PCs menos potentes. La pestaña Jugar muestra la memoria, los mods y el modo rendimiento, y Complementos muestra lo que ya tienes instalado."
       },
       "de": {
-        "title": "Neue Minecraft-Versionen und Kontowechsel im Spiel",
-        "content": "Vertex unterstützt jetzt Minecraft 1.20.1 bis 1.21.11 mit demselben Aussehen in jeder Version. Neu: Konten direkt im Spiel wechseln (es zeigt die im Launcher gespeicherten Konten, und der Launcher folgt deiner Auswahl), die Sprachliste von Minecraft kennzeichnet die von Vertex unterstützten Sprachen mit dem Vertex-Logo, jeder Bildschirm weichzeichnet die Welt dahinter, ein neu gestalteter HUD-Editor sowie viele Korrekturen bei Umhängen und Modulen."
+        "title": "Neues Vertex-Menü, schärferes HUD und Leistungsmodus",
+        "content": "Ein neues Vertex-Fenster im Spiel (rechte Umschalttaste): Module, Kosmetik, Musik, Screenshots und Konten sehen in jeder Minecraft-Version gleich aus. Das HUD nutzt die Minecraft-Schrift auf scharfen, dunklen Pixel-Panels, und der HUD-Editor zeigt die Leisten für Gesundheit, Hunger und Erfahrung genau dort, wo sie im Spiel sind. Umhänge bewegen sich flüssig und bleiben scharf, und Albumcover sind klar. Schneller spielen: Java 25 für Minecraft 1.20.5–1.21.11, kein FPS-Limit für neue Profile und ein Leistungsmodus im Tab Vertex Boost für schwächere PCs. Der Tab Spielen zeigt Speicher, Mods und Leistungsmodus, und Erweiterungen zeigt, was du schon installiert hast."
       },
       "fr": {
-        "title": "Nouvelles versions de Minecraft et changement de compte en jeu",
-        "content": "Vertex prend désormais en charge Minecraft de la 1.20.1 à la 1.21.11, avec le même rendu sur chaque version. Nouveautés : change de compte directement en jeu (la liste reprend les comptes enregistrés dans le launcher, et le launcher suit ton choix), la liste des langues de Minecraft marque d'un logo Vertex les langues prises en charge, chaque écran floute le monde en arrière-plan, un éditeur de HUD refait et de nombreuses corrections de capes et de modules."
+        "title": "Nouveau menu Vertex, HUD plus net et mode performance",
+        "content": "Une nouvelle fenêtre Vertex en jeu (Maj droite) : modules, cosmétiques, musique, captures d'écran et comptes ont le même rendu sur chaque version de Minecraft. Le HUD utilise la police de Minecraft sur des panneaux pixel sombres et nets, et l'éditeur de HUD affiche les barres de vie, de faim et d'expérience exactement là où elles sont en jeu. Les capes bougent avec fluidité et restent nettes, et les pochettes d'album sont claires. Plus rapide : Java 25 pour Minecraft 1.20.5–1.21.11, pas de limite de FPS pour les nouveaux profils et un mode performance dans l'onglet Vertex Boost pour les PC moins puissants. L'onglet Jouer affiche la mémoire, les mods et le mode performance, et Ajouts montre ce que tu as déjà installé."
       },
       "pt": {
-        "title": "Novas versões do Minecraft e troca de conta no jogo",
-        "content": "O Vertex agora oferece suporte ao Minecraft da 1.20.1 à 1.21.11, com o mesmo visual em todas as versões. Novidades: troque de conta dentro do jogo (ele lista as contas salvas no launcher, e o launcher acompanha sua escolha), a lista de idiomas do Minecraft marca com o logo do Vertex os idiomas que o Vertex fala, cada tela desfoca o mundo ao fundo, um editor de HUD reformulado e muitas correções de capas e módulos."
+        "title": "Novo menu do Vertex, HUD mais nítido e modo desempenho",
+        "content": "Uma nova janela do Vertex no jogo (Shift direito): módulos, cosméticos, música, capturas de tela e contas têm o mesmo visual em todas as versões do Minecraft. O HUD usa a fonte do Minecraft em painéis de pixels escuros e nítidos, e o editor de HUD mostra as barras de vida, fome e experiência exatamente onde elas ficam no jogo. As capas se movem com fluidez e ficam nítidas, e as artes dos álbuns aparecem com clareza. Mais desempenho: Java 25 para o Minecraft 1.20.5–1.21.11, sem limite de FPS em perfis novos e um modo desempenho na aba Vertex Boost para PCs mais fracos. A aba Jogar mostra a memória, os mods e o modo desempenho, e Complementos mostra o que você já tem instalado."
       },
       "it": {
-        "title": "Nuove versioni di Minecraft e cambio account in gioco",
-        "content": "Vertex ora supporta Minecraft dalla 1.20.1 alla 1.21.11, con lo stesso aspetto su ogni versione. Novità: cambia account direttamente in gioco (mostra gli account salvati nel launcher e il launcher segue la tua scelta), l'elenco lingue di Minecraft segna con il logo Vertex le lingue supportate, ogni schermata sfoca il mondo sullo sfondo, un editor HUD rinnovato e molte correzioni a mantelli e moduli."
+        "title": "Nuovo menu Vertex, HUD più nitido e modalità prestazioni",
+        "content": "Una nuova finestra Vertex in gioco (Maiusc destro): moduli, cosmetici, musica, screenshot e account hanno lo stesso aspetto su ogni versione di Minecraft. L'HUD usa il font di Minecraft su pannelli pixel scuri e nitidi, e l'editor HUD mostra le barre di salute, fame ed esperienza esattamente dove sono in gioco. I mantelli si muovono in modo fluido e restano nitidi, e le copertine degli album sono definite. Più veloce: Java 25 per Minecraft 1.20.5–1.21.11, nessun limite di FPS per i nuovi profili e una modalità prestazioni nella scheda Vertex Boost per i PC meno potenti. La scheda Gioca mostra memoria, mod e modalità prestazioni, e Componenti aggiuntivi mostra ciò che hai già installato."
       },
       "zh": {
-        "title": "新的 Minecraft 版本与游戏内切换账户",
-        "content": "Vertex 现已支持 Minecraft 1.20.1 至 1.21.11，每个版本外观一致。新功能：在游戏内直接切换账户（列出启动器中保存的账户，启动器会跟随你的选择）；Minecraft 自带的语言列表会用 Vertex 标志标出 Vertex 支持的语言；所有界面都会模糊背后的世界；重新设计的 HUD 编辑器；以及对披风和模块的大量修复。"
+        "title": "全新 Vertex 菜单、更清晰的 HUD 和性能模式",
+        "content": "游戏内全新的 Vertex 窗口（右 Shift）：模块、装扮、音乐、截图和账户在每个 Minecraft 版本上外观一致。HUD 使用 Minecraft 字体，显示在清晰的深色像素面板上；HUD 编辑器会把生命值、饥饿值和经验条显示在它们在游戏中的确切位置。披风动作流畅且清晰，专辑封面也更清楚。运行更快：Minecraft 1.20.5–1.21.11 使用 Java 25，新配置不限制 FPS，并在 Vertex Boost 标签页中为配置较低的电脑提供性能模式。“开始游戏”标签页会显示内存、模组和性能模式，“附加内容”会显示你已安装的内容。"
       },
       "ja": {
-        "title": "新しい Minecraft バージョンとゲーム内でのアカウント切り替え",
-        "content": "Vertex は Minecraft 1.20.1 から 1.21.11 に対応し、どのバージョンでも同じ見た目になりました。新機能：ゲーム内でアカウントを切り替え（ランチャーに保存したアカウントを一覧表示し、ランチャーも選択に追従）、Minecraft 標準の言語リストで Vertex 対応言語に Vertex のロゴを表示、すべての画面で背後のワールドをぼかし表示、HUD エディターの刷新、そしてマントやモジュールの多数の修正。"
+        "title": "新しい Vertex メニュー、よりくっきりした HUD とパフォーマンスモード",
+        "content": "ゲーム内の新しい Vertex ウィンドウ（右 Shift）：モジュール、コスメティック、音楽、スクリーンショット、アカウントがどの Minecraft バージョンでも同じ見た目になりました。HUD は Minecraft のフォントをくっきりした暗いピクセルパネルに表示し、HUD エディターは体力・満腹度・経験値バーをゲーム内とまったく同じ位置に表示します。マントはなめらかに動いてくっきり表示され、アルバムアートも鮮明です。より快適に：Minecraft 1.20.5–1.21.11 は Java 25 で動作し、新しいプロファイルは FPS 上限なし、Vertex Boost タブには低スペック PC 向けのパフォーマンスモードを追加。「プレイ」タブにはメモリ、Mod、パフォーマンスモードが表示され、「アドオン」ではインストール済みのものがわかります。"
       },
       "ko": {
-        "title": "새로운 Minecraft 버전과 게임 내 계정 전환",
-        "content": "Vertex가 이제 Minecraft 1.20.1부터 1.21.11까지 지원하며 모든 버전에서 같은 모습입니다. 새 기능: 게임 안에서 바로 계정 전환(런처에 저장된 계정을 보여 주고 런처가 선택을 따라갑니다), Minecraft 기본 언어 목록에서 Vertex가 지원하는 언어에 Vertex 로고 표시, 모든 화면이 뒤의 월드를 흐리게 처리, 새로 만든 HUD 편집기, 그리고 망토와 모듈의 다양한 수정."
+        "title": "새 Vertex 메뉴, 더 선명한 HUD와 성능 모드",
+        "content": "게임 안의 새 Vertex 창(오른쪽 Shift): 모듈, 꾸미기 아이템, 음악, 스크린샷, 계정이 모든 Minecraft 버전에서 같은 모습입니다. HUD는 선명하고 어두운 픽셀 패널 위에 Minecraft 글꼴을 사용하며, HUD 편집기는 체력·배고픔·경험치 바를 게임 속 위치 그대로 보여 줍니다. 망토는 부드럽게 움직이고 선명하며, 앨범 커버도 깨끗하게 보입니다. 더 빠르게: Minecraft 1.20.5–1.21.11은 Java 25로 실행되고, 새 프로필은 FPS 제한이 없으며, Vertex Boost 탭에 저사양 PC를 위한 성능 모드가 추가되었습니다. 플레이 탭은 메모리, 모드, 성능 모드를 보여 주고, 추가 콘텐츠에서는 이미 설치한 항목을 확인할 수 있습니다."
       },
       "ru": {
-        "title": "Новые версии Minecraft и смена аккаунта в игре",
-        "content": "Vertex теперь поддерживает Minecraft с 1.20.1 по 1.21.11 с одинаковым видом на каждой версии. Новое: смена аккаунта прямо в игре (показывает аккаунты, сохранённые в лаунчере, а лаунчер следует вашему выбору), в списке языков Minecraft поддерживаемые Vertex языки отмечены логотипом Vertex, каждый экран размывает мир позади, переработанный редактор HUD и множество исправлений плащей и модулей."
+        "title": "Новое меню Vertex, более чёткий HUD и режим производительности",
+        "content": "Новое окно Vertex в игре (правый Shift): модули, косметика, музыка, скриншоты и аккаунты выглядят одинаково на каждой версии Minecraft. HUD использует шрифт Minecraft на чётких тёмных пиксельных панелях, а редактор HUD показывает полосы здоровья, голода и опыта именно там, где они находятся в игре. Плащи двигаются плавно и остаются чёткими, а обложки альбомов — резкими. Быстрее: Java 25 для Minecraft 1.20.5–1.21.11, без ограничения FPS в новых профилях и режим производительности во вкладке Vertex Boost для слабых ПК. Вкладка «Играть» показывает память, моды и режим производительности, а «Дополнения» — то, что у вас уже установлено."
       },
       "tr": {
-        "title": "Yeni Minecraft sürümleri ve oyun içinde hesap değiştirme",
-        "content": "Vertex artık Minecraft 1.20.1'den 1.21.11'e kadar her sürümde aynı görünümle çalışıyor. Yenilikler: oyunun içinden hesap değiştirme (başlatıcıda kayıtlı hesapları listeler, başlatıcı seçiminizi takip eder), Minecraft'ın kendi dil listesinde Vertex'in desteklediği diller Vertex logosuyla işaretlenir, her ekran arkadaki dünyayı bulanıklaştırır, yenilenmiş HUD düzenleyici ve pelerin ile modüllerde birçok düzeltme."
+        "title": "Yeni Vertex menüsü, daha net HUD ve performans modu",
+        "content": "Oyun içinde yeni Vertex penceresi (Sağ Shift): modüller, kozmetikler, müzik, ekran görüntüleri ve hesaplar her Minecraft sürümünde aynı görünür. HUD, net ve koyu piksel panellerde Minecraft yazı tipini kullanır; HUD düzenleyici can, açlık ve deneyim çubuklarını oyundaki yerlerinde gösterir. Pelerinler akıcı hareket eder ve net kalır, albüm kapakları da keskindir. Daha hızlı: Minecraft 1.20.5–1.21.11 için Java 25, yeni profillerde FPS sınırı yok ve zayıf bilgisayarlar için Vertex Boost sekmesinde performans modu. Oyna sekmesi belleği, modları ve performans modunu gösterir; Eklentiler ise zaten yüklü olanları gösterir."
       },
       "ar": {
-        "title": "إصدارات ماينكرافت جديدة وتبديل الحساب داخل اللعبة",
-        "content": "يدعم Vertex الآن ماينكرافت من 1.20.1 إلى 1.21.11 بالمظهر نفسه في كل إصدار. الجديد: تبديل الحساب من داخل اللعبة (يعرض الحسابات المحفوظة في المشغّل ويتبع المشغّل اختيارك)، وقائمة اللغات في ماينكرافت تضع شعار Vertex بجانب اللغات التي يدعمها، وكل شاشة تطمس العالم خلفها، ومحرّر HUD أُعيد تصميمه، وإصلاحات كثيرة للعباءات والوحدات."
+        "title": "قائمة Vertex جديدة وواجهة HUD أوضح ووضع الأداء",
+        "content": "نافذة Vertex جديدة داخل اللعبة (Shift الأيمن): الوحدات والمظاهر والموسيقى ولقطات الشاشة والحسابات تبدو بالشكل نفسه في كل إصدار من ماينكرافت. تستخدم واجهة HUD خط ماينكرافت على لوحات بكسل داكنة وحادة، ويعرض محرّر HUD أشرطة الصحة والجوع والخبرة في أماكنها نفسها داخل اللعبة. تتحرك العباءات بسلاسة وتبقى واضحة، وأغلفة الألبومات أوضح. أداء أسرع: Java 25 لماينكرافت 1.20.5–1.21.11، ودون حد لمعدل الإطارات في الملفات الشخصية الجديدة، ووضع الأداء في تبويب Vertex Boost للأجهزة الأضعف. يعرض تبويب «العب» الذاكرة والمودات ووضع الأداء، وتعرض «الإضافات» ما ثبّتّه بالفعل."
       },
       "hi": {
-        "title": "नए Minecraft संस्करण और गेम के अंदर खाता बदलना",
-        "content": "Vertex अब Minecraft 1.20.1 से 1.21.11 तक हर संस्करण में एक जैसे रूप के साथ काम करता है। नया: गेम के अंदर से खाता बदलें (यह लॉन्चर में सहेजे गए खाते दिखाता है और लॉन्चर आपकी पसंद का पालन करता है), Minecraft की अपनी भाषा सूची में Vertex द्वारा समर्थित भाषाओं पर Vertex का लोगो, हर स्क्रीन पीछे की दुनिया को धुंधला करती है, नया HUD एडिटर, और केप तथा मॉड्यूल में कई सुधार।"
+        "title": "नया Vertex मेनू, ज़्यादा साफ़ HUD और परफ़ॉर्मेंस मोड",
+        "content": "गेम में नई Vertex विंडो (Right Shift): मॉड्यूल, कॉस्मेटिक्स, संगीत, स्क्रीनशॉट और अकाउंट हर Minecraft वर्शन पर एक जैसे दिखते हैं। HUD साफ़, गहरे पिक्सेल पैनल पर Minecraft का फ़ॉन्ट इस्तेमाल करता है, और HUD एडिटर हेल्थ, भूख और एक्सपीरियंस बार ठीक वहीं दिखाता है जहाँ वे गेम में होते हैं। केप आसानी से हिलते हैं और साफ़ दिखते हैं, और एल्बम कवर भी साफ़ हैं। ज़्यादा तेज़: Minecraft 1.20.5–1.21.11 के लिए Java 25, नई प्रोफ़ाइल में FPS की कोई सीमा नहीं, और कमज़ोर कंप्यूटरों के लिए Vertex Boost टैब में परफ़ॉर्मेंस मोड। खेलें टैब मेमोरी, मॉड और परफ़ॉर्मेंस मोड दिखाता है, और ऐड-ऑन में दिखता है कि आपने पहले से क्या इंस्टॉल किया है।"
       },
       "id": {
-        "title": "Versi Minecraft baru dan ganti akun di dalam game",
-        "content": "Vertex kini mendukung Minecraft 1.20.1 hingga 1.21.11 dengan tampilan yang sama di setiap versi. Baru: ganti akun langsung di dalam game (menampilkan akun yang tersimpan di launcher, dan launcher mengikuti pilihanmu), daftar bahasa bawaan Minecraft menandai bahasa yang didukung Vertex dengan logo Vertex, setiap layar mengaburkan dunia di belakangnya, editor HUD yang dirombak, serta banyak perbaikan jubah dan modul."
+        "title": "Menu Vertex baru, HUD lebih tajam, dan mode performa",
+        "content": "Jendela Vertex baru di dalam game (Shift kanan): modul, kosmetik, musik, tangkapan layar, dan akun terlihat sama di setiap versi Minecraft. HUD memakai font Minecraft di panel piksel gelap yang tajam, dan editor HUD menampilkan bar nyawa, lapar, dan pengalaman tepat di tempatnya dalam game. Jubah bergerak mulus dan tetap tajam, dan sampul album terlihat jelas. Lebih cepat: Java 25 untuk Minecraft 1.20.5–1.21.11, tanpa batas FPS untuk profil baru, dan mode performa di tab Vertex Boost untuk PC yang lebih lemah. Tab Main menampilkan memori, mod, dan mode performa, dan Add-on menampilkan apa yang sudah kamu pasang."
       }
     }
   }
